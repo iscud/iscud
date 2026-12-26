@@ -10,4 +10,10 @@ never mind what's that is.
 <img src="https://img.shields.io/badge/Blender-000000?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
 <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 
+<br>
+
+<a href="https://github.com/iscud/TempCleaner"><img src="assets/tempcleaner.svg" alt="TempCleaner, a small, safe cleaner for temporary files on Windows" width="100%"></a>
+
+<a href="https://github.com/iscud/TempCleaner/releases/latest"><img src="https://img.shields.io/badge/Download-2563EB?style=for-the-badge" alt="Download TempCleaner"></a> <a href="https://github.com/iscud/TempCleaner"><img src="https://img.shields.io/badge/Source%20code-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a> <img src="https://img.shields.io/github/v/release/iscud/TempCleaner?style=for-the-badge&label=Version&labelColor=000000&color=27272A" alt="Latest version"> <img src="https://img.shields.io/badge/License-MIT-27272A?style=for-the-badge&labelColor=000000" alt="MIT License">
+
 </div>
