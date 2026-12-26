@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Scud AKA Oliver" width="100%">
 
-I make desktop tools for Windows and games on Roblox.
+never mind what's that is.
 
 <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Luau-000000?style=for-the-badge&logo=luau&logoColor=white" alt="Luau">
